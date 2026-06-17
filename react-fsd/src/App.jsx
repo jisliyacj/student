@@ -1,11 +1,13 @@
 import React from 'react'
-import Counter from './components/Counter'
+import ArrayTask from './components/ArrayTask'
+
 
 
 const App = () => {
   return (
     <>
-    <Counter></Counter>
+    <ArrayTask></ArrayTask>
+    
     </>
   )
 }
